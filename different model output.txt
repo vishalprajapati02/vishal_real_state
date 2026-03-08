@@ -1,0 +1,17 @@
+Model Output:
+
+RandomForestRegressor
+mean:  6.575221417443473
+std deviation:  1.512710913155517
+
+LinearRegression
+mean:  7.821003070162183
+std deviation:  1.7940896209086827
+
+DecisionTreeRegressor
+mean:  9.2084071837894
+std deviation:  2.1149217480277813
+
+GradientBoostingRegressor
+mean:  6.559802278727409
+std deviation:  1.7290056139942696
